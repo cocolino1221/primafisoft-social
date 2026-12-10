@@ -146,7 +146,7 @@ const MascotTrack: React.FC<{SCENES: SceneDef[]}> = ({SCENES}) => {
   );
 };
 
-export const Episode: React.FC<{SCENES: SceneDef[]; W: Wd[]; KEY: string[]; audio: string; ep: string; end: number}> = ({SCENES, W, KEY, audio, ep, end}) => {
+export const Episode: React.FC<{SCENES: SceneDef[]; W: Wd[]; KEY: string[]; audio: string; ep: string; end: number; next?: string}> = ({SCENES, W, KEY, audio, ep, end, next = 'Urmărește pentru episodul 2'}) => {
   const f = useCurrentFrame();
   const keys = React.useMemo(() => new Set(KEY), [KEY]);
   const endFade = interpolate(f, [s2f(end), s2f(end + 0.8)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -166,7 +166,7 @@ export const Episode: React.FC<{SCENES: SceneDef[]; W: Wd[]; KEY: string[]; audi
       <AbsoluteFill style={{background: BG, opacity: endFade, display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column'}}>
         <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 90, color: '#fff', letterSpacing: -2}}>PrimafiSoft</div>
         <div style={{fontFamily: 'Inter', fontWeight: 500, fontSize: 36, color: '#bdbdc7', marginTop: 18}}>Securitate și IT, pe înțelesul tuturor</div>
-        <div style={{marginTop: 40}}><Label>Urmărește pentru episodul 2</Label></div>
+        <div style={{marginTop: 40}}><Label>{next}</Label></div>
       </AbsoluteFill>
       <Audio src={staticFile(audio)} />
     </AbsoluteFill>
