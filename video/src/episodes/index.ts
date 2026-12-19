@@ -4,4 +4,5 @@ import * as ep02 from './ep02';
 import * as ep03 from './ep03';
 import * as ep04 from './ep04';
 import * as ep05 from './ep05';
-export const EPISODES = [ep01, ep02, ep03, ep04, ep05];
+import * as ep06 from './ep06';
+export const EPISODES = [ep01, ep02, ep03, ep04, ep05, ep06];
