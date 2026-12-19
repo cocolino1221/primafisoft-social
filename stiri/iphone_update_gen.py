@@ -33,11 +33,11 @@ s1=f"""<!doctype html><html><head><meta charset=utf-8>{FONTS}<style>{CSS}
 <div class=ig><h2>IPHONE-UL TĂU ARE<br>O ACTUALIZARE IMPORTANTĂ</h2><div class=s>137 de probleme reparate în iOS 27.3.</div>
 <div class=row><div class=box><h3>NEACTUALIZAT</h3><p><i>⌨</i>TASTELE POT FI CITITE</p><p><i>🌐</i>SITE-URI PERICULOASE</p><p><i>💬</i>WHATSAPP BLOCAT*</p></div>
 <div class=arr>→</div>
-<div class=att><h3>CE VERSIUNE CAUȚI</h3><div class=msg><b>iOS 27.3</b><span>iPhone 11 sau mai nou</span></div><div class=msg><b>iOS 26.7.4</b><span>dacă rămâi pe iOS 26</span></div><div class=msg><b>iOS 18.7.12</b><span>iPhone XS, XS Max, XR</span></div></div></div>
+<div class=att><h3>CE VERSIUNE CAUȚI</h3><div class=msg><b>iOS 27.3</b><span>iPhone 11 sau mai nou</span></div><div class=msg><b>iOS 18.7.12</b><span>iPhone XS, XS Max, XR</span></div></div></div>
 <div class=ok2>Configurări → General → Actualizare software</div>
 <div class=ft><span>*pe versiunile iOS vulnerabile. Surse: Apple, WhatsApp, dec. 2026</span><span class=mono>primafisoft.com</span></div></div>
 </div></body></html>"""
-items=[("✓","Ai iPhone 11 sau mai nou?","Configurări → General → Actualizare software. Instalează iOS 27.3 sau, dacă rămâi pe iOS 26, versiunea 26.7.4."),
+items=[("✓","Ai iPhone 11 sau mai nou?","Configurări → General → Actualizare software. Dacă îți este oferit iOS 27.3, instalează-l."),
 ("!","Ai iPhone XS, XS Max sau XR?","Nu primesc iOS 27. Verifică să ai cel puțin iOS 18.7.12."),
 ("!","WhatsApp îți cere să actualizezi?","Nu apăsa pe linkuri primite în mesaje. Actualizează doar din Configurări."),
 ("✕","Telefonul nu mai primește actualizări?","Nu-l mai folosi pentru bancă și emailul de serviciu. Plănuiește înlocuirea.")]
