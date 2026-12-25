@@ -52,7 +52,7 @@ h1{{font-weight:800;font-size:64px;letter-spacing:-2px;line-height:1}}h1 span{{c
 </style></head><body><div class=card>
 <div class=hd><div class=av>P</div><div class=nm>PrimafiSoft<small>Securitate online · ce faci acum</small></div></div>
 <div class=ig2><h1>Ce faci <span>acum</span></h1>{li}
-<div class=cta>Vrei să-ți securizăm conturile firmei? <em style="white-space:nowrap">Scrie-ne în DM</em>.</div></div>
+<div class=cta>Vrei să-ți securizăm conturile firmei? <em style="white-space:nowrap">Scrie-ne în DM</em>.<div style="margin-top:14px;padding-top:14px;border-top:2px solid #2e2f3a;font-size:28px">Ți-a fost util? <em>Dă-ne follow</em> pentru un sfat nou de securitate în fiecare zi.</div></div></div>
 </div></body></html>"""
 async def main():
     async with async_playwright() as p:
