@@ -146,7 +146,20 @@ const MascotTrack: React.FC<{SCENES: SceneDef[]}> = ({SCENES}) => {
   );
 };
 
-export const Episode: React.FC<{SCENES: SceneDef[]; W: Wd[]; KEY: string[]; audio: string; ep: string; end: number; next?: string}> = ({SCENES, W, KEY, audio, ep, end, next = 'Urmărește pentru episodul 2'}) => {
+// Hook card: the episode's question, big, from the very first frame (cover + first 1.3 s), then fades out.
+const HookCard: React.FC<{hook: string; ep: string}> = ({hook, ep}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [s2f(1.3), s2f(1.7)], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  if (o <= 0) return null;
+  return (
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1480, background: BG, opacity: o, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '0 80px', boxSizing: 'border-box'}}>
+      <div style={{fontFamily: MONO, fontSize: 34, color: ORANGE, letterSpacing: 4, marginBottom: 40}}>{ep.replace('// ', '')}</div>
+      <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 96, lineHeight: 1.1, letterSpacing: -2, color: '#fff', textAlign: 'center'}}>{hook}</div>
+    </div>
+  );
+};
+
+export const Episode: React.FC<{SCENES: SceneDef[]; W: Wd[]; KEY: string[]; audio: string; ep: string; end: number; next?: string; hook?: string}> = ({SCENES, W, KEY, audio, ep, end, next = 'Urmărește pentru episodul 2', hook}) => {
   const f = useCurrentFrame();
   const keys = React.useMemo(() => new Set(KEY), [KEY]);
   const endFade = interpolate(f, [s2f(end), s2f(end + 0.8)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -154,19 +167,22 @@ export const Episode: React.FC<{SCENES: SceneDef[]; W: Wd[]; KEY: string[]; audi
     <AbsoluteFill style={{background: BG}}>
       <style>{fonts}</style>
       <AbsoluteFill style={{background: 'radial-gradient(900px 700px at 60% 35%, rgba(255,255,255,.05), transparent 70%)'}} />
-      <div style={{position: 'absolute', top: 120, left: 70, fontFamily: MONO, fontSize: 28, color: '#8a8a96', letterSpacing: 3}}>{ep}</div>
+      <div style={{position: 'absolute', top: 120, left: 70, fontFamily: MONO, fontSize: 30, color: ORANGE, letterSpacing: 3}}>{ep}</div>
       {SCENES.map((s, i) => (
         <Sequence key={i} from={s2f(s.from)} durationInFrames={s2f(s.to) - s2f(s.from)}>
           <s.C />
         </Sequence>
       ))}
       <MascotTrack SCENES={SCENES} />
+      {hook && <HookCard hook={hook} ep={ep} />}
       <Captions W={W} KEY={keys} />
       <div style={{position: 'absolute', bottom: 120, width: '100%', textAlign: 'center', fontFamily: 'Inter', fontWeight: 700, fontSize: 34, color: '#8a8a96', letterSpacing: 6}}>PRIMAFISOFT</div>
       <AbsoluteFill style={{background: BG, opacity: endFade, display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column'}}>
         <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 90, color: '#fff', letterSpacing: -2}}>PrimafiSoft</div>
         <div style={{fontFamily: 'Inter', fontWeight: 500, fontSize: 36, color: '#bdbdc7', marginTop: 18}}>Securitate și IT, pe înțelesul tuturor</div>
         <div style={{marginTop: 40}}><Label>{next}</Label></div>
+        <div style={{marginTop: 70, background: ORANGE, color: '#fff', fontFamily: 'Inter', fontWeight: 800, fontSize: 58, padding: '22px 46px', borderRadius: 24, border: `5px solid ${INK}`, transform: `scale(${1 + 0.04 * Math.sin(f / 4)})`}}>👉 Dă follow @primafisoft</div>
+        <div style={{fontFamily: 'Inter', fontWeight: 500, fontSize: 34, color: '#bdbdc7', marginTop: 26}}>Un sfat nou de securitate în fiecare zi</div>
       </AbsoluteFill>
       <Audio src={staticFile(audio)} />
     </AbsoluteFill>

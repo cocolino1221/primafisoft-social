@@ -163,5 +163,6 @@ export const META = {
   audio: 'ep09.wav',
   W: words,
   next: 'Urmărește pentru episodul 10',
+  hook: 'Te sună „poliția”, apoi „banca”?',
   KEY: ['„polițist”,', 'bancă”?', 'Închide', '„fond', 'rezervă”', 'nimănui.', '181.000', 'FBI,', 'niciodată', 'card.', '1911.', 'părinților!'],
 };
