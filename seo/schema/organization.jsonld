@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["Organization", "LocalBusiness"],
+  "@id": "https://primafisoft.com/#org",
+  "name": "PrimafiSoft",
+  "url": "https://primafisoft.com",
+  "logo": "https://primafisoft.com/logo.png",
+  "image": "https://primafisoft.com/og.jpg",
+  "description": "Firmă românească de software: site-uri și magazine online, aplicații mobile și web, CRM, plăți și abonamente, automatizări pentru afaceri.",
+  "telephone": "[TELEFON]",
+  "email": "[EMAIL]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[STRADA ȘI NUMĂRUL]",
+    "addressLocality": "[ORAȘ – Bistrița?]",
+    "addressRegion": "[JUDEȚ – Bistrița-Năsăud?]",
+    "postalCode": "[COD POȘTAL]",
+    "addressCountry": "RO"
+  },
+  "areaServed": ["RO", "EU"],
+  "vatID": "[CUI]",
+  "sameAs": [
+    "https://www.instagram.com/primafisoft",
+    "https://www.tiktok.com/@primafisoft56",
+    "https://www.facebook.com/[PAGINA]",
+    "https://www.youtube.com/channel/UChBPuS5hVLuF2a1Z-CIgVpA"
+  ],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@id": "https://primafisoft.com/clinical#app"}},
+    {"@type": "Offer", "itemOffered": {"@id": "https://primafisoft.com/easyteam-crm#app"}},
+    {"@type": "Offer", "itemOffered": {"@id": "https://primafisoft.com/payflow#app"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Realizare site-uri și magazine online", "url": "https://primafisoft.com/site-uri"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dezvoltare aplicații mobile și web", "url": "https://primafisoft.com/aplicatii"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automatizări pentru firme", "url": "https://primafisoft.com/automatizari"}}
+  ]
+}

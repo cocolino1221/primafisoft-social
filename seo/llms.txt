@@ -1,0 +1,24 @@
+# PrimafiSoft
+
+> Firmă românească de software. Facem site-uri și magazine online, aplicații mobile și web, CRM, plăți și abonamente și automatizări pentru firme mici și mijlocii din România și UE.
+
+## Produse
+- [CliniCal](https://primafisoft.com/clinical): software pentru clinici și cabinete medicale, cu programări online, fișă medicală digitală (CIM-10), scrisori medicale PDF și acorduri semnate pe tabletă.
+- [EasyTeam CRM](https://primafisoft.com/easyteam-crm): CRM cu pipeline vizual, automatizări DACĂ/ATUNCI și WhatsApp integrat; de la 99 EUR/lună.
+- [PayFlow](https://primafisoft.com/payflow): unește și administrează mai multe conturi Stripe, cu abonamente personalizate, linkuri de plată, TVA UE și SEPA; 14 zile gratuit.
+
+## Servicii
+- [Site-uri și magazine online](https://primafisoft.com/site-uri)
+- [Aplicații mobile și web](https://primafisoft.com/aplicatii)
+- [Automatizări pentru firme](https://primafisoft.com/automatizari)
+
+## Proiecte
+- [Descoperă Bistrița-Năsăud](https://primafisoft.com/proiecte/discoverbn): hartă turistică gratuită cu 208 locuri din județ.
+- Aplicația Bistrița FM: radioul orașului pe telefon.
+- adamskager.dk: comenzi online de torturi pentru o cofetărie din Danemarca.
+
+## Securitate online
+- [Sfaturi de securitate](https://primafisoft.com/blog): explicații scurte pentru oameni obișnuiți despre țepe, SMS-uri false și protejarea conturilor.
+
+## Contact
+- Telefon / WhatsApp: [TELEFON] · E-mail: [EMAIL] · Instagram: @primafisoft · TikTok: @primafisoft56

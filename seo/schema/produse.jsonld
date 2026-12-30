@@ -1,0 +1,56 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://primafisoft.com/clinical#app",
+    "name": "CliniCal",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Software pentru clinici medicale",
+    "operatingSystem": "Web, iOS, Android",
+    "url": "https://primafisoft.com/clinical",
+    "description": "Programări online, fișă medicală digitală cu CIM-10, scrisori medicale PDF și acorduri semnate pe tabletă, într-o singură platformă pentru clinici.",
+    "publisher": {"@id": "https://primafisoft.com/#org"},
+    "inLanguage": "ro"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://primafisoft.com/easyteam-crm#app",
+    "name": "EasyTeam CRM",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "CRM",
+    "operatingSystem": "Web",
+    "url": "https://primafisoft.com/easyteam-crm",
+    "description": "CRM cu pipeline vizual, automatizări DACĂ/ATUNCI pe contracte și plăți și WhatsApp integrat într-un singur inbox.",
+    "publisher": {"@id": "https://primafisoft.com/#org"},
+    "offers": [
+      {"@type": "Offer", "name": "Starter", "price": "99", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "99", "priceCurrency": "EUR", "unitText": "lună"}},
+      {"@type": "Offer", "name": "Growth", "price": "249", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "249", "priceCurrency": "EUR", "unitText": "lună"}}
+    ],
+    "inLanguage": "ro"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://primafisoft.com/payflow#app",
+    "name": "PayFlow",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "url": "https://primafisoft.com/payflow",
+    "sameAs": "https://app.gopayflow.io",
+    "description": "Unește și administrează mai multe conturi Stripe într-un singur panou, cu abonamente personalizate, linkuri de plată, TVA UE și SEPA. 14 zile gratuit.",
+    "publisher": {"@id": "https://primafisoft.com/#org"},
+    "inLanguage": "ro"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Descoperă Bistrița-Năsăud",
+    "applicationCategory": "TravelApplication",
+    "url": "https://discoverbn.primafisoft.com",
+    "description": "Hartă turistică gratuită cu 208 locuri din Bistrița-Năsăud: 72 de trasee, 33 de obiective, 91 de cazări și 12 locuri de mâncare. În română, engleză și franceză.",
+    "isAccessibleForFree": true,
+    "inLanguage": ["ro", "en", "fr"],
+    "creator": {"@id": "https://primafisoft.com/#org"}
+  }
+]
