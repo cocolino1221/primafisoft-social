@@ -7,3 +7,6 @@ data,ora,format,slug,subiect_scurt,tip_subiect,carlig,uuid_postari_metricool
 2026-12-30,12:00,card_reel,cabana_revelion_falsa,Cabane de Revelion care nu există (caz Iași–Brașov),romanesc,"Ai găsit cabană de Revelion pe OLX?",7930067364831316035
 2026-12-30,15:30,tiktok_carusel_card,cabana_revelion_falsa,Cabane de Revelion care nu există (caz Iași–Brașov),romanesc,"Ai găsit cabană de Revelion pe OLX?",-5703862078597937719
 2026-12-30,21:00,clip_mascota,ep11_telefon_revelion,"Pregătește telefonul înainte de Revelion: cod de blocare, localizare, blocare cartelă (ora mutată de la 19:00 la 21:00: regula de 3 ore față de postarea brandului de la 18:00 pe IG/FB)",sfat_atemporal,"Pleci la petrecere de Revelion?",-3561518846594300005
+2026-12-31,12:00,card_reel,bilete_revelion_false,Bilete false la petreceri de Revelion vândute în grupuri (avertizare DNSC),sfat_atemporal,"Cumperi bilet de Revelion de pe Facebook?",-1935547867051636913
+2026-12-31,15:30,tiktok_carusel_card,bilete_revelion_false,Bilete false la petreceri de Revelion vândute în grupuri (avertizare DNSC),sfat_atemporal,"Cumperi bilet de Revelion de pe Facebook?",-4463282477239023690
+2026-12-31,19:00,clip_mascota,ep12_amenda_sms_falsa,SMS cu amendă de viteză falsă și copie a Ghișeul.ro (avertizări DNSC),sfat_atemporal,"Ai primit SMS cu amendă de plătit?",-8598731811203888362
