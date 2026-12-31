@@ -10,4 +10,5 @@ import * as ep08 from './ep08';
 import * as ep09 from './ep09';
 import * as ep10 from './ep10';
 import * as ep11 from './ep11';
-export const EPISODES = [ep01, ep02, ep03, ep04, ep05, ep06, ep07, ep08, ep09, ep10, ep11];
+import * as ep12 from './ep12';
+export const EPISODES = [ep01, ep02, ep03, ep04, ep05, ep06, ep07, ep08, ep09, ep10, ep11, ep12];

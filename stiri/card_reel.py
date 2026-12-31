@@ -7,6 +7,7 @@ Are nevoie de:
     stiri/<slug>_1.jpg, stiri/<slug>_2.jpg   (cardurile 1080x1350)
     stiri/<slug>.voice.txt, cu formatul:
         HOOK: Te sună „suportul” Coinbase?        <- textul mare de sus, cum apare pe ecran
+        LABEL: SFATUL ZILEI                       <- opțional (implicit: ȘTIREA ZILEI)
         ---
         textul vocii pentru imaginea 1 (fonetic pentru Piper: numere în litere, „uai-fai” etc.)
         ---
@@ -53,7 +54,7 @@ def voice(text, out, tmp):
     sh(f'ffmpeg -loglevel error -y -i {raw} -af "asetrate=22050*1.09,aresample=22050,atempo=1/1.09,highpass=f=90,equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=0.08:ratio=4:attack=5:release=80" -ar 48000 -ac 1 {out}')
 
 
-def render_pngs(hook, tmp):
+def render_pngs(hook, tmp, label="ȘTIREA ZILEI"):
     from playwright.sync_api import sync_playwright
     fonts = "".join(f'<link rel="stylesheet" href="file://{FONTS}/{w}.css">' for w in (500, 700, 800))
     base = "*{margin:0;padding:0;box-sizing:border-box}body{font-family:Inter;background:#0b0f16;color:#fff;overflow:hidden}"
@@ -61,7 +62,7 @@ def render_pngs(hook, tmp):
     body{{width:{W}px;height:{BAND_H}px;display:flex;flex-direction:column;justify-content:center;padding:70px 70px 20px}}
     .t{{font-family:'DejaVu Sans Mono',monospace;color:#e8743b;font-size:30px;letter-spacing:4px;margin-bottom:26px}}
     h1{{font-weight:800;font-size:76px;line-height:1.08;letter-spacing:-2px}}</style></head>
-    <body><div class=t>SECURITATE ONLINE · ȘTIREA ZILEI</div><h1 id=h>{hook}</h1></body></html>"""
+    <body><div class=t>SECURITATE ONLINE · {label}</div><h1 id=h>{hook}</h1></body></html>"""
     end = f"""<!doctype html><html><head><meta charset=utf-8>{fonts}<style>{base}
     body{{width:{W}px;height:{H}px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#17171c}}
     .n{{font-weight:800;font-size:92px;letter-spacing:-2px}}.s{{font-weight:500;font-size:36px;color:#bdbdc7;margin-top:18px}}
@@ -112,7 +113,10 @@ def main():
     parts = [x.strip() for x in open(vt, encoding="utf-8").read().split("\n---\n")]
     if len(parts) != 3 or not parts[0].startswith("HOOK:"):
         sys.exit("formatul .voice.txt: HOOK: ... / --- / text 1 / --- / text 2")
-    hook = parts[0][5:].strip()
+    head = parts[0].splitlines()
+    hook = head[0][5:].strip()
+    # optional second line "LABEL: SFATUL ZILEI" (default: ȘTIREA ZILEI)
+    label = next((l[6:].strip().upper() for l in head[1:] if l.startswith("LABEL:")), "ȘTIREA ZILEI")
     ensure_assets()
     out = f"clips/stire_{slug}.mp4"
     with tempfile.TemporaryDirectory() as tmp:
@@ -122,7 +126,7 @@ def main():
         d1, d2 = dur(v1), dur(v2)
         XF, PAD1, PAD2, END = 0.4, 0.5, 0.9, 2.4
         s1, s2 = d1 + PAD1 + XF, d2 + PAD2      # slide 1 holds until its voice is done, then slides away
-        render_pngs(hook, tmp)
+        render_pngs(hook, tmp, label)
         band = os.path.join(tmp, "band.png")
         segment(img1, s1, band, os.path.join(tmp, "s1.mp4"), True)
         segment(img2, s2, band, os.path.join(tmp, "s2.mp4"), False)
