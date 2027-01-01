@@ -1,0 +1,6 @@
+HOOK: Folosești iPhone?
+LABEL: ȘTIRE INTERNAȚIONALĂ
+---
+Folosești Ai-fon? Cercetătorii au descoperit un program care a furat date de pe mii de telefoane Ai-fon din peste nouăzeci de țări. Telefonul se infecta doar intrând pe un sait capcană, dacă avea o versiune veche de sistem. Fura parole salvate și mesaje.
+---
+Intră în Configurări, General, Actualizare software și instalează ultima versiune. Apoi pornește actualizările automate. Dă folou, mâine îți arăt alte informații utile!
