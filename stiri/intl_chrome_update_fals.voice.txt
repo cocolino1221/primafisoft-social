@@ -1,0 +1,6 @@
+HOOK: Un site îți cere să actualizezi Chrome?
+LABEL: ȘTIRE INTERNAȚIONALĂ
+---
+Un sait îți cere să actualizezi Crom? Atenție! Cercetătorii au găsit un program nou care fură date de pe calculatoare Mac. O pagină te păcălește să lipești o comandă, apoi apare o fereastră falsă de actualizare Gugăl Crom, care îți cere parola. Programul fură parole, conturi și portofele cripto.
+---
+Actualizează Crom doar din meniul lui și nu lipi niciodată comenzi cerute de un sait, nici pe Uindous. Dă folou, mâine îți arăt alte informații utile!
